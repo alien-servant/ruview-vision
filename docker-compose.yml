@@ -1,0 +1,9 @@
+# Original RuView by ruvnet (MIT) — simulated data mode, no hardware.
+# Real sensing needs ESP32-S3 CSI board on your own WiFi. See ORIGINAL-RUVIEW.md
+services:
+  ruview:
+    image: ruvnet/wifi-densepose:latest
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      - RUVIEW_API_TOKEN=${RUVIEW_API_TOKEN:?set RUVIEW_API_TOKEN to a token you make up}
